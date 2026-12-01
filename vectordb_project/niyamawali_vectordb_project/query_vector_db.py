@@ -107,4 +107,4 @@ if __name__ == "__main__":
     print("To run a REAL query with a live question, uncomment below")
     print("(requires bge-m3 model download):")
     print("=" * 70)
-    embed_and_query("According to the Niyamawali, what are the main responsibilities and duties of a government employee, and what actions may be taken if an employee fails to perform those duties properly?", top_k=5)
+    embed_and_query(question, top_k=5)
