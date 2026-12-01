@@ -187,3 +187,24 @@ Query: According to the Niyamawali, what are the main responsibilities and dutie
     summary: यस खण्डले अनधिकृत यात्री/माल ढुवानी, बाटो इजाजत बिना सेवा सञ्चालन, कानुनी प्रावधान उल्लङ्घन वा छतको क्यारियर नहटाउनेजस्ता कार्यमा बाटो इजाजतपत्र बढीमा छ महिनासम्म निलम्बन गर्न सकिने व्यवस्था गर्दछ।
     content: देहायको कार्य गरेमा अधिकार प्राप्त अधिकारीले त्यस्तो सवारीको बाटो इजाजतपत्र बढीमा छ महिनाको लागि निलम्बन गर्न सक्नेछः (क) ऐनको दफा १०२ विपरीत हुनेगरी ...
 shash@Shashwats-MacBook-Pro Archive % 
+
+
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+####################        retrieval quality problem.     ###########################
+
+
+The query is ambiguous: a business license could mean company registration, a transport-service operating permit, a driving school permit, or another business authorization.
+
+Your AIN collection contains vehicle and transport legislation, not necessarily every type of business licensing law.
+
+
+
+
+
+
+
