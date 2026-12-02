@@ -29,7 +29,7 @@ BASE_DIR = Path(__file__).resolve().parent
 
 DB_PATH = str(BASE_DIR / "chroma_db")
 COLLECTION_NAME = "niyam_chunks"
-question = "what is the process for obtaining a business license in nepal? "
+question = "ड्राइभिङ लाइसेन्स नवीकरण गर्न कति शुल्क लाग्छ?"
 
 
 def get_collection():
